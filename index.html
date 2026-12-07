@@ -77,6 +77,7 @@ footer{background:#061b35;color:white;padding:40px 0 20px}.footer-grid{display:g
 <script>
 const WHATSAPP_NUMBER="918084089786";
 function whatsappUrl(message){
-  return "https://web.whatsapp.com/send?phone="+WHATSAPP_NUMBER+"&text="+encodeURIComponent(message||"Hello, I want to know about Kangen Water.");
+return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+|"Hello, I want to know about Kangen Water.");
 }
 document.querySelec
